@@ -1,0 +1,42 @@
+/* ALL COMMON CSS START */
+*{
+    margin: 0;
+    padding: 0;
+}
+a{
+    text-decoration: none;
+    display: inline-block;
+}
+ul,ol{
+    list-style-type: none;
+}
+h1,h2,h3,h4,h5,h6{
+    margin: 0;
+    padding: 0;
+    line-height: 0.8;
+}
+.conTainer{
+    width: 1320px;
+    margin: 0 auto;
+    height: 30px;
+}
+/* ALL COMMON CSS END */
+
+/* headerPertStar */
+#HeaderPert{
+    background: rgba(0, 0, 0, 0.50);
+    padding: 50px 0;
+}
+/* headerPertEnd */
+.FlexHeader{
+    display: flex;
+justify-content: space-evenly;
+}
+.hManu ul li{
+    display: inline-block;
+    font-size: 15px;
+    padding-right: 15px;
+}
+.bUtton{
+    display: flex;
+}
