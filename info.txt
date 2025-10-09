@@ -4,4 +4,5 @@ https://wporganic.com/html/cathedral-church/version1/index.html
 google fonts family
  font-family: "Source Sans 3", sans-serif;
  font-family: "Playfair Display", serif;
+ font-family: "Handlee", cursive;
 
